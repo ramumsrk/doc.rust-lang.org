@@ -1,0 +1,3 @@
+# Ignore `target/' diretory tree and it's contents
+# anywhere in the repository
+**/target/
