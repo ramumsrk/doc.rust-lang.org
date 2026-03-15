@@ -1,0 +1,15 @@
+Installed packages
+Name            : rust-doc
+Epoch           : 0
+Version         : 1.93.1
+Release         : 1.fc43
+Architecture    : x86_64
+Installed size  : 578.7 MiB
+Source          : rust-1.93.1-1.fc43.src.rpm
+From repository : updates
+Summary         : Documentation for Rust
+URL             : https://www.rust-lang.org
+License         : (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+Description     : This package includes HTML documentation for the Rust programming language and
+                : its standard library.
+Vendor          : Fedora Project

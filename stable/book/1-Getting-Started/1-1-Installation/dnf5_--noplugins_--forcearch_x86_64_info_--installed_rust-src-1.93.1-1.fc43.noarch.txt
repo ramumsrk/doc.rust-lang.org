@@ -1,0 +1,15 @@
+Installed packages
+Name            : rust-src
+Epoch           : 0
+Version         : 1.93.1
+Release         : 1.fc43
+Architecture    : noarch
+Installed size  : 42.2 MiB
+Source          : rust-1.93.1-1.fc43.src.rpm
+From repository : updates
+Summary         : Sources for the Rust standard library
+URL             : https://www.rust-lang.org
+License         : (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+Description     : This package includes source files for the Rust standard library. It may be
+                : useful as a reference for code completion tools in various editors.
+Vendor          : Fedora Project

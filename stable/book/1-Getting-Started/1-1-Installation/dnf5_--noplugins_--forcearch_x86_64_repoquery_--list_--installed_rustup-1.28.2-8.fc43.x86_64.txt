@@ -1,0 +1,14 @@
+/usr/bin/rustup-init
+/usr/lib/.build-id
+/usr/lib/.build-id/88
+/usr/lib/.build-id/88/1d53d75738184c9dc1426a1fc811f3274cea70
+/usr/share/bash-completion/completions/rustup.bash
+/usr/share/doc/rustup
+/usr/share/doc/rustup/CHANGELOG.md
+/usr/share/doc/rustup/README.md
+/usr/share/fish/vendor_completions.d/rustup.fish
+/usr/share/licenses/rustup
+/usr/share/licenses/rustup/LICENSE-APACHE
+/usr/share/licenses/rustup/LICENSE-MIT
+/usr/share/licenses/rustup/LICENSE.dependencies
+/usr/share/zsh/site-functions/_rustup

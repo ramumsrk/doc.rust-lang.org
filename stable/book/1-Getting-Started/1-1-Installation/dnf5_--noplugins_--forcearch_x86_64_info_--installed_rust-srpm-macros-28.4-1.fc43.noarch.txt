@@ -1,0 +1,14 @@
+Installed packages
+Name            : rust-srpm-macros
+Epoch           : 0
+Version         : 28.4
+Release         : 1.fc43
+Architecture    : noarch
+Installed size  : 5.5 KiB
+Source          : cargo-rpm-macros-28.4-1.fc43.src.rpm
+From repository : updates
+Summary         : RPM macros for building Rust projects
+URL             : https://codeberg.org/rust2rpm/cargo-rpm-macros
+License         : MIT
+Description     : RPM macros for building source packages for Rust projects.
+Vendor          : Fedora Project

@@ -1,0 +1,11 @@
+[package]
+name = "hello_cargo"
+version = "0.0.0"
+edition = "2024"
+authors = ["ramumsrk02071981@gmail.com"]
+
+[dependencies]
+
+[[bin]]
+path = "src/hello_cargo.rs"
+name = "hello_cargo"

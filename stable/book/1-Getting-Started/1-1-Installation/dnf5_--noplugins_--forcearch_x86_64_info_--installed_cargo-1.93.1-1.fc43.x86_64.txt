@@ -1,0 +1,15 @@
+Installed packages
+Name            : cargo
+Epoch           : 0
+Version         : 1.93.1
+Release         : 1.fc43
+Architecture    : x86_64
+Installed size  : 22.5 MiB
+Source          : rust-1.93.1-1.fc43.src.rpm
+From repository : updates
+Summary         : Rust's package manager and build tool
+URL             : https://www.rust-lang.org
+License         : (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+Description     : Cargo is a tool that allows Rust projects to declare their various dependencies
+                : and ensure that you'll always get a repeatable build.
+Vendor          : Fedora Project

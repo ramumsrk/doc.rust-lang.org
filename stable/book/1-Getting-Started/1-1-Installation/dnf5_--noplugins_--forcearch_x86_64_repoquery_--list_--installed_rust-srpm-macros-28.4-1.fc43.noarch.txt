@@ -1,0 +1,5 @@
+/usr/lib/rpm/macros.d/macros.aaa-cargo-srpm
+/usr/lib/rpm/macros.d/macros.rust
+/usr/lib/rpm/macros.d/macros.rust-srpm
+/usr/share/licenses/rust-srpm-macros
+/usr/share/licenses/rust-srpm-macros/LICENSE
